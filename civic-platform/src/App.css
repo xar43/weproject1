@@ -1,0 +1,41 @@
+/* ROOT LEVEL FIXES FOR WHITE SCROLL */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  transition: background-color 0.3s ease;
+}
+
+/* Jab light mode ho */
+html {
+  background-color: #ffffff;
+}
+
+/* Jab dark mode ho (HTML tag check karta hai) */
+html.dark {
+  background-color: #030712 !important; /* Tailwind gray-950 */
+}
+
+/* Ensure the react root matches the background */
+#root {
+  min-height: 100vh;
+  background-color: inherit;
+}
+
+/* Custom Scrollbar for better look */
+html.dark ::-webkit-scrollbar {
+  width: 8px;
+}
+html.dark ::-webkit-scrollbar-track {
+  background: #030712;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: #1f2937;
+  border-radius: 10px;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
